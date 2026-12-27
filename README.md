@@ -241,6 +241,7 @@ I'm using some emoticons to give you more information on these links.
   * [Github](https://github.com/) 💰🆓 🔝
 * Website auditors
   * [Checkbot](https://www.checkbot.io/) 💰🆓 🔝
+  * [Prism – Test translated layouts](https://thamaraiselvans2005.github.io/prism/) 🆓
 * Playgrounds
   * [Codepen](https://codepen.io/) 💰🆓 🔝
   * [CodeSandbox](https://codesandbox.io/)
